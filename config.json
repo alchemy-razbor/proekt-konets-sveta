@@ -1,0 +1,2992 @@
+{
+  "bookId": "proekt-konets-sveta",
+  "bookTitle": "Проект «Конец света»",
+  "bookAuthor": "Энди Вейер",
+  "totalDurationSec": 4491.33,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Раздел 0. Об авторе, названии и книге",
+      "shortTitle": "Об авторе, названии и книге",
+      "duration": 308.49,
+      "audio": "media/chapters/ch00.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Раскрытая книга и звёздная карта"
+        },
+        {
+          "time": 9.76,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Натюрморт выживания на Красной планете"
+        },
+        {
+          "time": 19.94,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Чертежи орбит и формулы на синей бумаге"
+        },
+        {
+          "time": 24.46,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Тень человека перед звёздной бездной"
+        },
+        {
+          "time": 33.0,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Разрозненные рукописи на столе"
+        },
+        {
+          "time": 36.3,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Холодная власть и рубиновая энергия"
+        },
+        {
+          "time": 52.48,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Сомневающийся герой в янтарном свете"
+        },
+        {
+          "time": 58.16,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Идеализированный силуэт на синем чертеже"
+        },
+        {
+          "time": 61.5,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Отражение сомнений в тёмном стекле"
+        },
+        {
+          "time": 66.88,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Мел, блокнот и стальная переборка"
+        },
+        {
+          "time": 72.36,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Пробуждение в пустоте среди звёзд"
+        },
+        {
+          "time": 84.76,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Тропа из светящихся загадок в темноте"
+        },
+        {
+          "time": 96.7,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Тёплый свет книги на ночном подоконнике"
+        },
+        {
+          "time": 100.22,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Тёплый фонарь среди серых монолитов"
+        },
+        {
+          "time": 110.12,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Слеза на странице с формулами"
+        },
+        {
+          "time": 122.5,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Маяк доверия в Тёмном лесу космоса"
+        },
+        {
+          "time": 137.9,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Лупа над звёздным компасом"
+        },
+        {
+          "time": 144.36,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Корабль в межзвёздном полёте"
+        },
+        {
+          "time": 148.74,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Три пересекающихся световых кольца"
+        },
+        {
+          "time": 154.08,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Бросок надежды через всё поле"
+        },
+        {
+          "time": 170.12,
+          "src": "media/slides/ch00_021.webp",
+          "title": "Золотой луч сквозь высокие своды"
+        },
+        {
+          "time": 176.9,
+          "src": "media/slides/ch00_022.webp",
+          "title": "Свет надежды на лице героя"
+        },
+        {
+          "time": 184.48,
+          "src": "media/slides/ch00_023.webp",
+          "title": "Инженерный стол с логарифмической линейкой"
+        },
+        {
+          "time": 191.82,
+          "src": "media/slides/ch00_024.webp",
+          "title": "Белый силуэт на фоне бескрайней тьмы"
+        },
+        {
+          "time": 196.64,
+          "src": "media/slides/ch00_025.webp",
+          "title": "Три переплёта в меняющемся свете"
+        },
+        {
+          "time": 200.64,
+          "src": "media/slides/ch00_026.webp",
+          "title": "Книга и тающая дуга полёта"
+        },
+        {
+          "time": 216.54,
+          "src": "media/slides/ch00_027.webp",
+          "title": "Кинозал со спины зрителей"
+        },
+        {
+          "time": 226.04,
+          "src": "media/slides/ch00_028.webp",
+          "title": "Тускнеющее Солнце в холодном сумраке"
+        },
+        {
+          "time": 237.8,
+          "src": "media/slides/ch00_029.webp",
+          "title": "Вертикаль и горизонталь в космосе"
+        },
+        {
+          "time": 241.68,
+          "src": "media/slides/ch00_030.webp",
+          "title": "Шаг из тени в столб света"
+        },
+        {
+          "time": 250.24,
+          "src": "media/slides/ch00_031.webp",
+          "title": "Два корабля напротив друг друга"
+        },
+        {
+          "time": 256.54,
+          "src": "media/slides/ch00_032.webp",
+          "title": "Звёздная обложка в полумраке"
+        },
+        {
+          "time": 261.48,
+          "src": "media/slides/ch00_033.webp",
+          "title": "Весы расчёта и искры чуда"
+        },
+        {
+          "time": 272.9,
+          "src": "media/slides/ch00_034.webp",
+          "title": "Маяк над грозовой бездной"
+        },
+        {
+          "time": 282.06,
+          "src": "media/slides/ch00_035.webp",
+          "title": "Солнечный луч поверх строгих формул"
+        },
+        {
+          "time": 291.46,
+          "src": "media/slides/ch00_036.webp",
+          "title": "Светящийся круг над раскрытой книгой"
+        },
+        {
+          "time": 296.66,
+          "src": "media/slides/ch00_037.webp",
+          "title": "Первое дыхание в полной темноте"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c01_ch00_0",
+          "shortsCode": "Круг 1",
+          "time": 262.94,
+          "question": "Почему роман называется «Молитва в безнадёжной ситуации» (Hail Mary), а в прокате — «Конец света»?",
+          "anchor": "Зачем предельно научному роману, где каждый шаг просчитан в джоулях,",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Пробуждение в коме и первый вопрос",
+      "shortTitle": "Пробуждение в коме и первый вопрос",
+      "duration": 350.46,
+      "audio": "media/chapters/ch01.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "Динамик в кромешном мраке"
+        },
+        {
+          "time": 7.26,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Холодный пульс звуковой волны"
+        },
+        {
+          "time": 13.36,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Тяжёлое возвращение в сознание"
+        },
+        {
+          "time": 21.12,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Взгляд снизу на стальные роборуки"
+        },
+        {
+          "time": 32.44,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Провода и датчики на теле после комы"
+        },
+        {
+          "time": 37.02,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Первый хриплый ответ машине"
+        },
+        {
+          "time": 42.08,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Уход обратно в серый туман сна"
+        },
+        {
+          "time": 53.24,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Неожиданно сильная, но тяжёлая рука"
+        },
+        {
+          "time": 61.18,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Панорама спального отсека"
+        },
+        {
+          "time": 74.58,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Пустота вместо собственного имени"
+        },
+        {
+          "time": 85.68,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Холодный укол роборуки"
+        },
+        {
+          "time": 89.12,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Неожиданное бритьё под контролем автомата"
+        },
+        {
+          "time": 94.08,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Болезненное падение на палубу"
+        },
+        {
+          "time": 98.42,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Красная нить, пробивающая память"
+        },
+        {
+          "time": 106.74,
+          "src": "media/slides/ch01_015.webp",
+          "title": "Утренний свет в закусочной Сан-Франциско"
+        },
+        {
+          "time": 117.02,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Инфракрасная дуга между Солнцем и Венерой"
+        },
+        {
+          "time": 134.94,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Молчаливые соседи по отсеку"
+        },
+        {
+          "time": 144.6,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Восхождение к верхнему люку"
+        },
+        {
+          "time": 150.48,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Отсек научных приборов, привинченных к полу"
+        },
+        {
+          "time": 166.24,
+          "src": "media/slides/ch01_020.webp",
+          "title": "Запертый потолочный шлюз"
+        },
+        {
+          "time": 168.42,
+          "src": "media/slides/ch01_021.webp",
+          "title": "Стремительный дождь из приборов"
+        },
+        {
+          "time": 175.1,
+          "src": "media/slides/ch01_022.webp",
+          "title": "Искра научного азарта"
+        },
+        {
+          "time": 178.34,
+          "src": "media/slides/ch01_023.webp",
+          "title": "Опыт со свободным падением"
+        },
+        {
+          "time": 190.64,
+          "src": "media/slides/ch01_024.webp",
+          "title": "Ошеломляющий результат расчёта"
+        },
+        {
+          "time": 200.32,
+          "src": "media/slides/ch01_025.webp",
+          "title": "Самодельный маятник учёного"
+        },
+        {
+          "time": 206.48,
+          "src": "media/slides/ch01_026.webp",
+          "title": "Неизменный ритм маятника на двух палубах"
+        },
+        {
+          "time": 220.0,
+          "src": "media/slides/ch01_027.webp",
+          "title": "Исключение земной центрифуги"
+        },
+        {
+          "time": 226.34,
+          "src": "media/slides/ch01_028.webp",
+          "title": "Вечерний разговор со старой подругой"
+        },
+        {
+          "time": 232.0,
+          "src": "media/slides/ch01_029.webp",
+          "title": "Падающая кривая яркости Солнца"
+        },
+        {
+          "time": 249.32,
+          "src": "media/slides/ch01_030.webp",
+          "title": "Горькое осознание потери"
+        },
+        {
+          "time": 258.48,
+          "src": "media/slides/ch01_031.webp",
+          "title": "Единственный выживший в тишине отсека"
+        },
+        {
+          "time": 269.38,
+          "src": "media/slides/ch01_032.webp",
+          "title": "Вечер у экрана телевизора"
+        },
+        {
+          "time": 279.28,
+          "src": "media/slides/ch01_033.webp",
+          "title": "Движение живых точек в эфире"
+        },
+        {
+          "time": 289.66,
+          "src": "media/slides/ch01_034.webp",
+          "title": "Радость возвращённого призвания"
+        },
+        {
+          "time": 298.06,
+          "src": "media/slides/ch01_035.webp",
+          "title": "Тревожный багровый сигнал тревоги"
+        },
+        {
+          "time": 304.08,
+          "src": "media/slides/ch01_036.webp",
+          "title": "Закрытые ставни перед холодным светом"
+        },
+        {
+          "time": 317.42,
+          "src": "media/slides/ch01_037.webp",
+          "title": "Падающая пробирка в золотом луче"
+        },
+        {
+          "time": 333.94,
+          "src": "media/slides/ch01_038.webp",
+          "title": "Бланк экзамена и раскрытый блокнот исследователя"
+        },
+        {
+          "time": 339.38,
+          "src": "media/slides/ch01_039.webp",
+          "title": "Маятник, чертящий дугу пробуждения"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c02_ch01_0",
+          "shortsCode": "Круг 2",
+          "time": 302.76,
+          "question": "Почему книга начинается со школьного вопроса «Сколько будет два плюс два?» и желания, чтобы оставили в покое?",
+          "anchor": "Посмотрите, с чего начинается путь героя. Пока компьютер спрашивает у",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Опальный биолог, школа и водный астрофаг",
+      "shortTitle": "Опальный биолог, школа и водный астрофаг",
+      "duration": 314.71,
+      "audio": "media/chapters/ch02.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Солнечный кабинет биологии"
+        },
+        {
+          "time": 4.12,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Удивительный мир учителя биологии"
+        },
+        {
+          "time": 21.74,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Игра с мешочками в полёте"
+        },
+        {
+          "time": 24.2,
+          "src": "media/slides/ch02_004.webp",
+          "title": "Спор о ближайшей звезде"
+        },
+        {
+          "time": 39.64,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Свет призвания в тишине урока"
+        },
+        {
+          "time": 46.18,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Тёплый террариум перед грозовым стеклом"
+        },
+        {
+          "time": 62.56,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Приоткрытая дверь между уютом и ветром"
+        },
+        {
+          "time": 68.54,
+          "src": "media/slides/ch02_008.webp",
+          "title": "Мел и глобус, отбрасывающие тень компаса"
+        },
+        {
+          "time": 81.44,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Холодный гость в солнечной комнате"
+        },
+        {
+          "time": 88.1,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Неожиданное обращение по имени"
+        },
+        {
+          "time": 90.96,
+          "src": "media/slides/ch02_011.webp",
+          "title": "Абсолютные полномочия в одном взгляде"
+        },
+        {
+          "time": 99.44,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Забытая научная статья на столе"
+        },
+        {
+          "time": 103.68,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Красная черта поперёк научной догмы"
+        },
+        {
+          "time": 116.66,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Уход с коробкой книг по пустому коридору"
+        },
+        {
+          "time": 120.94,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Одинокая фигура против ряда мраморных пешек"
+        },
+        {
+          "time": 128.8,
+          "src": "media/slides/ch02_016.webp",
+          "title": "Тлеющие опоры моста над ущельем"
+        },
+        {
+          "time": 137.66,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Тяжёлая дверь на границе двух светов"
+        },
+        {
+          "time": 148.84,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Чёрные машины на сумеречной улице"
+        },
+        {
+          "time": 155.92,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Капсула в снегах и истребитель в небе"
+        },
+        {
+          "time": 162.86,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Тёмные искры жизни в плазме звезды"
+        },
+        {
+          "time": 171.26,
+          "src": "media/slides/ch02_021.webp",
+          "title": "Вскрытие свинцового контейнера в аргоне"
+        },
+        {
+          "time": 177.4,
+          "src": "media/slides/ch02_022.webp",
+          "title": "Испытание жаром и инфракрасный импульс"
+        },
+        {
+          "time": 186.08,
+          "src": "media/slides/ch02_023.webp",
+          "title": "Рождение имени «астрофаг»"
+        },
+        {
+          "time": 189.74,
+          "src": "media/slides/ch02_024.webp",
+          "title": "Подъём в конический командный отсек"
+        },
+        {
+          "time": 197.58,
+          "src": "media/slides/ch02_025.webp",
+          "title": "Герб миссии и память об экипаже"
+        },
+        {
+          "time": 210.16,
+          "src": "media/slides/ch02_026.webp",
+          "title": "Жёлтая рулетка на экране чужой звезды"
+        },
+        {
+          "time": 217.86,
+          "src": "media/slides/ch02_027.webp",
+          "title": "Чужая звезда за иллюминатором"
+        },
+        {
+          "time": 221.02,
+          "src": "media/slides/ch02_028.webp",
+          "title": "Ровная температура вдоль топливных магистралей"
+        },
+        {
+          "time": 229.62,
+          "src": "media/slides/ch02_029.webp",
+          "title": "Ледяная вода и раскалённая печь"
+        },
+        {
+          "time": 236.34,
+          "src": "media/slides/ch02_030.webp",
+          "title": "Остриё наношприца в перчатках химзащиты"
+        },
+        {
+          "time": 243.4,
+          "src": "media/slides/ch02_031.webp",
+          "title": "Крах теории в спектре воды"
+        },
+        {
+          "time": 250.84,
+          "src": "media/slides/ch02_032.webp",
+          "title": "Выход на пасмурную улицу после поражения"
+        },
+        {
+          "time": 255.26,
+          "src": "media/slides/ch02_033.webp",
+          "title": "Беззаботные улыбки двенадцатилетних"
+        },
+        {
+          "time": 262.32,
+          "src": "media/slides/ch02_034.webp",
+          "title": "Внезапный холод в солнечной комнате"
+        },
+        {
+          "time": 271.38,
+          "src": "media/slides/ch02_035.webp",
+          "title": "Отчаянное возвращение к Стратт"
+        },
+        {
+          "time": 279.64,
+          "src": "media/slides/ch02_036.webp",
+          "title": "Три рубиновые искры в стальном футляре"
+        },
+        {
+          "time": 282.64,
+          "src": "media/slides/ch02_037.webp",
+          "title": "Из рухнувших страниц — к звёздам"
+        },
+        {
+          "time": 298.62,
+          "src": "media/slides/ch02_038.webp",
+          "title": "Сосуд со швами из тёплого золота"
+        },
+        {
+          "time": 303.56,
+          "src": "media/slides/ch02_039.webp",
+          "title": "Фонарь на тропе рядом с брошенной наградой"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c05_ch02_0",
+          "shortsCode": "Круг 5",
+          "time": 48.12,
+          "question": "Школа — это бегство в «эмоциональный кокон» или ежедневный тренажёр контакта с Иным?",
+          "anchor": "Эта сцена дышит теплом, но позже прозвучит жёсткий упрёк: а",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c03_ch02_1",
+          "shortsCode": "Круг 3",
+          "time": 122.5,
+          "question": "Почему академическая наука выталкивает именно того учёного, чья «ересь» потом оказывается нужна миру?",
+          "anchor": "Здесь легко увидеть знакомую сказку про непризнанного гения и косных",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c04_ch02_2",
+          "shortsCode": "Круг 4",
+          "time": 282.84,
+          "question": "Что остаётся от учёного-бунтаря, когда реальность доказывает, что его главная «ересь» была ошибочной — а враг и спасение оказываются одним веществом?",
+          "anchor": "Главная ересь, стоившая Грейсу карьеры, рухнула за минуту. Он может",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Проект «Аве Мария», Ева Стратт и билет в один конец",
+      "shortTitle": "Проект «Аве Мария», Ева Стратт и билет в один конец",
+      "duration": 340.05,
+      "audio": "media/chapters/ch03.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Три рубиновые точки и улыбка учителя"
+        },
+        {
+          "time": 6.74,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Самодельный фанерный ящик в мастерской"
+        },
+        {
+          "time": 11.56,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Самодельные очки из скотча и камеры"
+        },
+        {
+          "time": 16.98,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Космический цикл между Солнцем и Венерой"
+        },
+        {
+          "time": 31.52,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Рождение четвёртой рубиновой точки"
+        },
+        {
+          "time": 39.18,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Посадка вертолёта на палубу «Ганьсу»"
+        },
+        {
+          "time": 48.84,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Международный совет в стальных стенах"
+        },
+        {
+          "time": 56.74,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Касание плеча и безграничная власть"
+        },
+        {
+          "time": 69.72,
+          "src": "media/slides/ch03_009.webp",
+          "title": "Единственная неугасающая звезда Тау Кита"
+        },
+        {
+          "time": 78.76,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Луч лазера и превращение энергии в массу"
+        },
+        {
+          "time": 89.92,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Одинокий исполин посреди открытого океана"
+        },
+        {
+          "time": 96.28,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Межзвёздный бросок к Тау Кита"
+        },
+        {
+          "time": 102.02,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Стальная линейка поверх груды папок"
+        },
+        {
+          "time": 113.0,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Тяжёлая корона на бетонном камне"
+        },
+        {
+          "time": 118.2,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Золотой ключ на холодной плите"
+        },
+        {
+          "time": 123.38,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Узкий мост над тёмной пропастью"
+        },
+        {
+          "time": 135.06,
+          "src": "media/slides/ch03_017.webp",
+          "title": "Четыре беспилотных зонда «Битл»"
+        },
+        {
+          "time": 149.36,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Почти пустая шкала топлива"
+        },
+        {
+          "time": 152.86,
+          "src": "media/slides/ch03_019.webp",
+          "title": "Четыре огонька уходят к далёкому дому"
+        },
+        {
+          "time": 164.52,
+          "src": "media/slides/ch03_020.webp",
+          "title": "Ночная палуба в открытом океане"
+        },
+        {
+          "time": 168.36,
+          "src": "media/slides/ch03_021.webp",
+          "title": "Ночной стол, джин и советская папка"
+        },
+        {
+          "time": 181.38,
+          "src": "media/slides/ch03_022.webp",
+          "title": "Тесная капсула посреди бездны"
+        },
+        {
+          "time": 188.46,
+          "src": "media/slides/ch03_023.webp",
+          "title": "Редкая золотая нить в спирали генов"
+        },
+        {
+          "time": 197.68,
+          "src": "media/slides/ch03_024.webp",
+          "title": "Твёрдое согласие в полумраке каюты"
+        },
+        {
+          "time": 204.9,
+          "src": "media/slides/ch03_025.webp",
+          "title": "Уходящие тени командира и инженера"
+        },
+        {
+          "time": 208.3,
+          "src": "media/slides/ch03_026.webp",
+          "title": "Силуэт напротив карты всей планеты"
+        },
+        {
+          "time": 223.14,
+          "src": "media/slides/ch03_027.webp",
+          "title": "Планета и одна свеча на чашах весов"
+        },
+        {
+          "time": 233.58,
+          "src": "media/slides/ch03_028.webp",
+          "title": "Тонкая черта между светом и тенью"
+        },
+        {
+          "time": 237.7,
+          "src": "media/slides/ch03_029.webp",
+          "title": "Космические похороны у открытого шлюза"
+        },
+        {
+          "time": 257.12,
+          "src": "media/slides/ch03_030.webp",
+          "title": "Диалог с роборукой в невесомости"
+        },
+        {
+          "time": 267.0,
+          "src": "media/slides/ch03_031.webp",
+          "title": "Бумажный кораблик в звёздной темноте"
+        },
+        {
+          "time": 276.14,
+          "src": "media/slides/ch03_032.webp",
+          "title": "Огонёк свечи в линзе механической руки"
+        },
+        {
+          "time": 285.04,
+          "src": "media/slides/ch03_033.webp",
+          "title": "Метроном и порядок вещей на столе"
+        },
+        {
+          "time": 292.96,
+          "src": "media/slides/ch03_034.webp",
+          "title": "Отрезанная ножом красная дуга"
+        },
+        {
+          "time": 304.48,
+          "src": "media/slides/ch03_035.webp",
+          "title": "Первое явление «Блип-Эй»"
+        },
+        {
+          "time": 314.06,
+          "src": "media/slides/ch03_036.webp",
+          "title": "Первый диалог вспышками двигателей"
+        },
+        {
+          "time": 320.84,
+          "src": "media/slides/ch03_037.webp",
+          "title": "Посылка с чужого корабля"
+        },
+        {
+          "time": 326.4,
+          "src": "media/slides/ch03_038.webp",
+          "title": "Выход в свет чужой звезды"
+        },
+        {
+          "time": 337.3,
+          "src": "media/slides/ch03_039.webp",
+          "title": "Два мира в свете чужой звезды"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c07_ch03_0",
+          "shortsCode": "Круг 7",
+          "time": 101.56,
+          "question": "Если «аполитичная» история восхищается добрым диктатором, не приучает ли она нас отдавать свободу первому эффективному менеджеру?",
+          "anchor": "Роман подаёт всевластие Евы Стратт легко и с юмором: бюрократия",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c06_ch03_1",
+          "shortsCode": "Круг 6",
+          "time": 209.56,
+          "question": "Права ли Ева Стратт, когда отменяет законы, этику и чужую свободу ради спасения семи миллиардов?",
+          "anchor": "Ева Стратт готова перешагнуть через законы, этику и чужую свободу",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c17_ch03_2",
+          "shortsCode": "Круг 17",
+          "time": 269.6,
+          "question": "Что удерживает рассудок в абсолютном одиночестве, когда нет ни дома, ни зрителей?",
+          "anchor": "Вокруг ни одного зрителя и некому сказать спасибо. Зачем светскому",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Прибытие к Тау Кита и чужой корабль",
+      "shortTitle": "Прибытие к Тау Кита и чужой корабль",
+      "duration": 352.08,
+      "audio": "media/chapters/ch04.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Воспоминание у Тау Кита"
+        },
+        {
+          "time": 5.36,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Совещание в Женеве с доктором Локкен"
+        },
+        {
+          "time": 13.02,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Смертельный просчёт невесомости"
+        },
+        {
+          "time": 23.56,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Проект центрифуги на зайлоновых тросах"
+        },
+        {
+          "time": 34.3,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Решение запустить центрифугу"
+        },
+        {
+          "time": 37.82,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Разделение «Аве Марии» в центрифугу"
+        },
+        {
+          "time": 50.48,
+          "src": "media/slides/ch04_007.webp",
+          "title": "«Блип-Эй» повторяет вращение"
+        },
+        {
+          "time": 60.56,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Принятие вращения за послание"
+        },
+        {
+          "time": 65.0,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Первое межзвёздное недопонимание"
+        },
+        {
+          "time": 69.88,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Загадочный цилиндр в лаборатории"
+        },
+        {
+          "time": 76.22,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Испытание стальным зубилом"
+        },
+        {
+          "time": 87.7,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Открытие ксенонита"
+        },
+        {
+          "time": 94.98,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Тайна левой резьбы и 31 усик"
+        },
+        {
+          "time": 108.2,
+          "src": "media/slides/ch04_014.webp",
+          "title": "Озарение над звёздным каталогом"
+        },
+        {
+          "time": 113.1,
+          "src": "media/slides/ch04_015.webp",
+          "title": "Трёхмерная карта вокруг Тау Кита"
+        },
+        {
+          "time": 118.8,
+          "src": "media/slides/ch04_016.webp",
+          "title": "Вторая линия Петровой"
+        },
+        {
+          "time": 126.78,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Общая беда — астрофаг"
+        },
+        {
+          "time": 136.5,
+          "src": "media/slides/ch04_018.webp",
+          "title": "Враг врага становится другом"
+        },
+        {
+          "time": 139.8,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Ответ из припоя и парафина"
+        },
+        {
+          "time": 155.18,
+          "src": "media/slides/ch04_020.webp",
+          "title": "Прицельный ответ через два часа"
+        },
+        {
+          "time": 162.16,
+          "src": "media/slides/ch04_021.webp",
+          "title": "Модель трубы — они хотят встретиться"
+        },
+        {
+          "time": 168.34,
+          "src": "media/slides/ch04_022.webp",
+          "title": "Алюминиевый круг с кормового бака"
+        },
+        {
+          "time": 181.7,
+          "src": "media/slides/ch04_023.webp",
+          "title": "Робот на рельсах машет в ответ"
+        },
+        {
+          "time": 189.76,
+          "src": "media/slides/ch04_024.webp",
+          "title": "Жизнь выше точки кипения воды"
+        },
+        {
+          "time": 201.3,
+          "src": "media/slides/ch04_025.webp",
+          "title": "Подтверждение скандальной теории"
+        },
+        {
+          "time": 207.76,
+          "src": "media/slides/ch04_026.webp",
+          "title": "Сближение «Блип-Эй» и «Аве Марии»"
+        },
+        {
+          "time": 212.62,
+          "src": "media/slides/ch04_027.webp",
+          "title": "Приклейка семиметрового туннеля"
+        },
+        {
+          "time": 219.56,
+          "src": "media/slides/ch04_028.webp",
+          "title": "Мозаика из сорока шестиугольников"
+        },
+        {
+          "time": 231.4,
+          "src": "media/slides/ch04_029.webp",
+          "title": "Выравнивание давления и шаг навстречу"
+        },
+        {
+          "time": 236.76,
+          "src": "media/slides/ch04_030.webp",
+          "title": "Запах аммиака и нестерпимый жар"
+        },
+        {
+          "time": 245.26,
+          "src": "media/slides/ch04_031.webp",
+          "title": "Живой звук: тук, тук, тук"
+        },
+        {
+          "time": 251.36,
+          "src": "media/slides/ch04_032.webp",
+          "title": "Коготь Рокки за прозрачным шестиугольником"
+        },
+        {
+          "time": 263.92,
+          "src": "media/slides/ch04_033.webp",
+          "title": "Первая встреча с Рокки"
+        },
+        {
+          "time": 281.76,
+          "src": "media/slides/ch04_034.webp",
+          "title": "Первобытный ужас и победа разума"
+        },
+        {
+          "time": 287.38,
+          "src": "media/slides/ch04_035.webp",
+          "title": "Музыкальные аккорды и шары с протонами"
+        },
+        {
+          "time": 309.54,
+          "src": "media/slides/ch04_036.webp",
+          "title": "Чудо живого диалога"
+        },
+        {
+          "time": 322.96,
+          "src": "media/slides/ch04_037.webp",
+          "title": "Безопасная поляна посреди Тёмного леса"
+        },
+        {
+          "time": 335.84,
+          "src": "media/slides/ch04_038.webp",
+          "title": "Двое исследователей против логики армий"
+        },
+        {
+          "time": 346.72,
+          "src": "media/slides/ch04_039.webp",
+          "title": "К кругу номер десять"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c10_ch04_0",
+          "shortsCode": "Круг 10",
+          "time": 311.32,
+          "question": "Почему встреча с Рокки — не опровержение «Тёмного леса», а только «безопасная поляна»?",
+          "anchor": "Кажется, мы только что стали свидетелями идеального чуда: два совершенно",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Рокки и рождение общего языка",
+      "shortTitle": "Рокки и рождение общего языка",
+      "duration": 348.35,
+      "audio": "media/chapters/ch05.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Крошечный квадратный мини-шлюз"
+        },
+        {
+          "time": 10.88,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Мост для передачи предметов"
+        },
+        {
+          "time": 13.74,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Строительная рулетка в шлюзе"
+        },
+        {
+          "time": 17.98,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Плавление резины в горячем аммиаке"
+        },
+        {
+          "time": 27.62,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Восторг Рокки от стальной пружины"
+        },
+        {
+          "time": 34.06,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Невидимые деления на ленте"
+        },
+        {
+          "time": 40.26,
+          "src": "media/slides/ch05_007.webp",
+          "title": "Внезапная догадка"
+        },
+        {
+          "time": 48.02,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Темнота «Блип-Эй» и рельефные часы"
+        },
+        {
+          "time": 59.86,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Мир пассивного сонара"
+        },
+        {
+          "time": 71.76,
+          "src": "media/slides/ch05_010.webp",
+          "title": "Опыт с алюминиевой панелью"
+        },
+        {
+          "time": 79.0,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Безошибочный ответ двумя руками"
+        },
+        {
+          "time": 84.12,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Воспоминание о суде со Стратт"
+        },
+        {
+          "time": 101.76,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Анализатор звуковых волн Фурье"
+        },
+        {
+          "time": 113.24,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Ноутбуки спина к спине и палочки от мороженого"
+        },
+        {
+          "time": 128.62,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Сердитый кулак Рокки"
+        },
+        {
+          "time": 140.32,
+          "src": "media/slides/ch05_016.webp",
+          "title": "Первые уроки общего языка"
+        },
+        {
+          "time": 142.98,
+          "src": "media/slides/ch05_017.webp",
+          "title": "Пять нот в одном слове"
+        },
+        {
+          "time": 148.44,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Переводчик в реальном времени"
+        },
+        {
+          "time": 159.58,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Феноменальная звуковая память Рокки"
+        },
+        {
+          "time": 168.7,
+          "src": "media/slides/ch05_020.webp",
+          "title": "Привычка «вопрос» и троекратный повтор"
+        },
+        {
+          "time": 177.1,
+          "src": "media/slides/ch05_021.webp",
+          "title": "Ампула с астрофагом: плохо, плохо, плохо"
+        },
+        {
+          "time": 186.0,
+          "src": "media/slides/ch05_022.webp",
+          "title": "Разговор аккордами и шестёрками"
+        },
+        {
+          "time": 198.58,
+          "src": "media/slides/ch05_023.webp",
+          "title": "Как понять совершенно Иного"
+        },
+        {
+          "time": 210.1,
+          "src": "media/slides/ch05_024.webp",
+          "title": "Почему люди слышат друг друга хуже"
+        },
+        {
+          "time": 218.44,
+          "src": "media/slides/ch05_025.webp",
+          "title": "К кругу номер одиннадцать"
+        },
+        {
+          "time": 223.98,
+          "src": "media/slides/ch05_026.webp",
+          "title": "Новый ритм сотрудничества"
+        },
+        {
+          "time": 228.85,
+          "src": "media/slides/ch05_027.webp",
+          "title": "Металлический шарик и число двадцать шесть"
+        },
+        {
+          "time": 238.02,
+          "src": "media/slides/ch05_028.webp",
+          "title": "Весы в невесомости и чистое железо"
+        },
+        {
+          "time": 260.14,
+          "src": "media/slides/ch05_029.webp",
+          "title": "Тихая перемена в отношениях"
+        },
+        {
+          "time": 267.02,
+          "src": "media/slides/ch05_030.webp",
+          "title": "Матрас Грейса в туннеле"
+        },
+        {
+          "time": 276.66,
+          "src": "media/slides/ch05_031.webp",
+          "title": "Просьба Рокки остаться рядом"
+        },
+        {
+          "time": 282.58,
+          "src": "media/slides/ch05_032.webp",
+          "title": "Ответ на октаву ниже — горе"
+        },
+        {
+          "time": 292.36,
+          "src": "media/slides/ch05_033.webp",
+          "title": "Один из двадцати трёх на «Блип-Эй»"
+        },
+        {
+          "time": 300.68,
+          "src": "media/slides/ch05_034.webp",
+          "title": "Ладонь Грейса на прозрачной стене"
+        },
+        {
+          "time": 307.54,
+          "src": "media/slides/ch05_035.webp",
+          "title": "Ладонь и коготь — больше не одиноки"
+        },
+        {
+          "time": 313.12,
+          "src": "media/slides/ch05_036.webp",
+          "title": "Десятки мелких проверок доверия"
+        },
+        {
+          "time": 327.32,
+          "src": "media/slides/ch05_037.webp",
+          "title": "Разумное доверие без абсолютных гарантий"
+        },
+        {
+          "time": 335.26,
+          "src": "media/slides/ch05_038.webp",
+          "title": "Шаг в неизвестность"
+        },
+        {
+          "time": 343.0,
+          "src": "media/slides/ch05_039.webp",
+          "title": "К кругу номер двенадцать"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c11_ch05_0",
+          "shortsCode": "Круг 11",
+          "time": 188.6,
+          "question": "Как договориться с тем, с кем нет ни общего тела, ни общего языка, ни общих органов чувств?",
+          "anchor": "Кажется почти невозможным: существо без глаз и рта, говорящее аккордами",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c12_ch05_1",
+          "shortsCode": "Круг 12",
+          "time": 314.16,
+          "question": "Можно ли доверять без гарантий — или доверие всегда начинается с первых проверенных знаков?",
+          "anchor": "От первых осторожных цилиндров до ладони и когтя на стекле",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Охрана сна и две валюты космоса",
+      "shortTitle": "Охрана сна и две валюты космоса",
+      "duration": 371.2,
+      "audio": "media/chapters/ch06.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Кровать Грейса на эпоксидном клее"
+        },
+        {
+          "time": 6.62,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Откровенный разговор двух выживших"
+        },
+        {
+          "time": 13.44,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Загадочная гибель экипажа Рокки"
+        },
+        {
+          "time": 24.02,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Неведение о космической радиации"
+        },
+        {
+          "time": 32.36,
+          "src": "media/slides/ch06_005.webp",
+          "title": "Природный щит родной планеты Рокки"
+        },
+        {
+          "time": 44.56,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Планета без луны"
+        },
+        {
+          "time": 52.74,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Случайное спасение среди баков с астрофагом"
+        },
+        {
+          "time": 62.02,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Страшная цена, заплаченная Землёй"
+        },
+        {
+          "time": 68.32,
+          "src": "media/slides/ch06_009.webp",
+          "title": "Защита корпуса «Аве Марии» на авианосце"
+        },
+        {
+          "time": 77.52,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Чёрные панели в пустыне Сахара"
+        },
+        {
+          "time": 89.1,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Термоядерные заряды в Антарктиде"
+        },
+        {
+          "time": 108.9,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Медцентр и проверка на устойчивость к коме"
+        },
+        {
+          "time": 117.2,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Сбой автоматики и гибель Яо и Илюхиной"
+        },
+        {
+          "time": 127.34,
+          "src": "media/slides/ch06_014.webp",
+          "title": "Разные трагедии двух экспедиций"
+        },
+        {
+          "time": 135.06,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Разные валюты выхода в космос"
+        },
+        {
+          "time": 140.74,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Слепое пятно идеальной защиты"
+        },
+        {
+          "time": 152.2,
+          "src": "media/slides/ch06_017.webp",
+          "title": "К кругу номер тринадцать"
+        },
+        {
+          "time": 156.62,
+          "src": "media/slides/ch06_018.webp",
+          "title": "Удивительная асимметрия развития"
+        },
+        {
+          "time": 164.64,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Компьютеры и физика людей"
+        },
+        {
+          "time": 174.12,
+          "src": "media/slides/ch06_020.webp",
+          "title": "Космический лифт из ксенонита"
+        },
+        {
+          "time": 184.32,
+          "src": "media/slides/ch06_021.webp",
+          "title": "Двенадцатигранная сфера Рокки в «Аве Марии»"
+        },
+        {
+          "time": 195.86,
+          "src": "media/slides/ch06_022.webp",
+          "title": "Восторг Рокки в земной лаборатории"
+        },
+        {
+          "time": 207.96,
+          "src": "media/slides/ch06_023.webp",
+          "title": "Панцирь опускается ниже локтей"
+        },
+        {
+          "time": 220.12,
+          "src": "media/slides/ch06_024.webp",
+          "title": "Сорок шесть лет одиночества"
+        },
+        {
+          "time": 237.1,
+          "src": "media/slides/ch06_025.webp",
+          "title": "Простой ремонтник"
+        },
+        {
+          "time": 246.76,
+          "src": "media/slides/ch06_026.webp",
+          "title": "Учёный и мастер — вместе разберутся"
+        },
+        {
+          "time": 257.96,
+          "src": "media/slides/ch06_027.webp",
+          "title": "Взгляд чуть сверху вниз"
+        },
+        {
+          "time": 266.82,
+          "src": "media/slides/ch06_028.webp",
+          "title": "Два разных дерева технологий"
+        },
+        {
+          "time": 275.92,
+          "src": "media/slides/ch06_029.webp",
+          "title": "Не проглядеть чужое превосходство"
+        },
+        {
+          "time": 282.84,
+          "src": "media/slides/ch06_030.webp",
+          "title": "К кругу номер четырнадцать"
+        },
+        {
+          "time": 288.46,
+          "src": "media/slides/ch06_031.webp",
+          "title": "Самая хрупкая сторона жизни"
+        },
+        {
+          "time": 295.98,
+          "src": "media/slides/ch06_032.webp",
+          "title": "Жидкая ртуть и паровые мышцы"
+        },
+        {
+          "time": 308.26,
+          "src": "media/slides/ch06_033.webp",
+          "title": "Паралич во время сна"
+        },
+        {
+          "time": 320.68,
+          "src": "media/slides/ch06_034.webp",
+          "title": "Вековой инстинкт охраны сна"
+        },
+        {
+          "time": 326.6,
+          "src": "media/slides/ch06_035.webp",
+          "title": "Грустно, грустно, грустно"
+        },
+        {
+          "time": 336.26,
+          "src": "media/slides/ch06_036.webp",
+          "title": "По очереди берегут покой друг друга"
+        },
+        {
+          "time": 341.7,
+          "src": "media/slides/ch06_037.webp",
+          "title": "Сон — момент полной безоружности"
+        },
+        {
+          "time": 350.88,
+          "src": "media/slides/ch06_038.webp",
+          "title": "Доверить сон труднее, чем формулу"
+        },
+        {
+          "time": 359.28,
+          "src": "media/slides/ch06_039.webp",
+          "title": "Что знает о близости Рокки"
+        },
+        {
+          "time": 366.62,
+          "src": "media/slides/ch06_040.webp",
+          "title": "К кругу номер пятнадцать"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c13_ch06_0",
+          "shortsCode": "Круг 13",
+          "time": 126.24,
+          "question": "Почему две цивилизации платят за выход в космос разными валютами — и правда ли, что у эридианцев не было «этического тормоза»?",
+          "anchor": "Обе экспедиции пришли к Тау Кита с тяжёлыми потерями, но",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c14_ch06_1",
+          "shortsCode": "Круг 14",
+          "time": 255.4,
+          "question": "Почему союз Грейса и Рокки — не «зеркало», а встреча двух разных деревьев технологий, где легко впасть в гордыню «старшего»?",
+          "anchor": "В начале знакомства Грейс почти невольно смотрит на Рокки чуть",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c15_ch06_2",
+          "shortsCode": "Круг 15",
+          "time": 341.0,
+          "question": "Почему доверить другому свой сон труднее и важнее, чем доверить ему формулу спасения мира?",
+          "anchor": "Формулами и приборами можно делиться даже с осторожным союзником, но",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. Десять километров цепи и авария у Эдриана",
+      "shortTitle": "Десять километров цепи и авария у Эдриана",
+      "duration": 363.8,
+      "audio": "media/chapters/ch07.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "Поворот судьбы"
+        },
+        {
+          "time": 3.08,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Билет в один конец"
+        },
+        {
+          "time": 11.34,
+          "src": "media/slides/ch07_003.webp",
+          "title": "Щедрый дар друга"
+        },
+        {
+          "time": 21.38,
+          "src": "media/slides/ch07_004.webp",
+          "title": "Слёзы надежды"
+        },
+        {
+          "time": 27.58,
+          "src": "media/slides/ch07_005.webp",
+          "title": "Ксенонитовый лабиринт"
+        },
+        {
+          "time": 43.16,
+          "src": "media/slides/ch07_006.webp",
+          "title": "Курс вдоль линии Петровой"
+        },
+        {
+          "time": 47.2,
+          "src": "media/slides/ch07_007.webp",
+          "title": "Планета Эдриан"
+        },
+        {
+          "time": 53.74,
+          "src": "media/slides/ch07_008.webp",
+          "title": "Орбитальная ловушка"
+        },
+        {
+          "time": 65.16,
+          "src": "media/slides/ch07_009.webp",
+          "title": "Сенсация под микроскопом"
+        },
+        {
+          "time": 75.68,
+          "src": "media/slides/ch07_010.webp",
+          "title": "Тайна природного хищника"
+        },
+        {
+          "time": 84.9,
+          "src": "media/slides/ch07_011.webp",
+          "title": "Смертельная граница"
+        },
+        {
+          "time": 99.88,
+          "src": "media/slides/ch07_012.webp",
+          "title": "План космической рыбалки"
+        },
+        {
+          "time": 103.12,
+          "src": "media/slides/ch07_013.webp",
+          "title": "Десять километров цепи"
+        },
+        {
+          "time": 112.72,
+          "src": "media/slides/ch07_014.webp",
+          "title": "Ньютоновский запас"
+        },
+        {
+          "time": 125.14,
+          "src": "media/slides/ch07_015.webp",
+          "title": "Орбитальный завод"
+        },
+        {
+          "time": 132.94,
+          "src": "media/slides/ch07_016.webp",
+          "title": "Двести тысяч звеньев"
+        },
+        {
+          "time": 146.66,
+          "src": "media/slides/ch07_017.webp",
+          "title": "День испытания"
+        },
+        {
+          "time": 148.82,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Над пылающей бездной"
+        },
+        {
+          "time": 164.62,
+          "src": "media/slides/ch07_019.webp",
+          "title": "Сфера с пробой"
+        },
+        {
+          "time": 173.92,
+          "src": "media/slides/ch07_020.webp",
+          "title": "Удар по корпусу"
+        },
+        {
+          "time": 177.2,
+          "src": "media/slides/ch07_021.webp",
+          "title": "Неуправляемый факел"
+        },
+        {
+          "time": 187.42,
+          "src": "media/slides/ch07_022.webp",
+          "title": "Рывок к пультам"
+        },
+        {
+          "time": 193.82,
+          "src": "media/slides/ch07_023.webp",
+          "title": "Отстрел баков"
+        },
+        {
+          "time": 199.58,
+          "src": "media/slides/ch07_024.webp",
+          "title": "Бешеный волчок"
+        },
+        {
+          "time": 206.66,
+          "src": "media/slides/ch07_025.webp",
+          "title": "В тисках кресла"
+        },
+        {
+          "time": 219.54,
+          "src": "media/slides/ch07_026.webp",
+          "title": "Последний вздох"
+        },
+        {
+          "time": 225.18,
+          "src": "media/slides/ch07_027.webp",
+          "title": "Ворвавшийся аммиак"
+        },
+        {
+          "time": 231.9,
+          "src": "media/slides/ch07_028.webp",
+          "title": "Подвиг в кислороде"
+        },
+        {
+          "time": 242.48,
+          "src": "media/slides/ch07_029.webp",
+          "title": "Горящий панцирь"
+        },
+        {
+          "time": 253.4,
+          "src": "media/slides/ch07_030.webp",
+          "title": "Падение на пульт"
+        },
+        {
+          "time": 261.4,
+          "src": "media/slides/ch07_031.webp",
+          "title": "Ручной режим центрифуги"
+        },
+        {
+          "time": 271.26,
+          "src": "media/slides/ch07_032.webp",
+          "title": "Ноша на плечах"
+        },
+        {
+          "time": 280.84,
+          "src": "media/slides/ch07_033.webp",
+          "title": "Аварийный рычаг"
+        },
+        {
+          "time": 289.24,
+          "src": "media/slides/ch07_034.webp",
+          "title": "Ожог аммиаком"
+        },
+        {
+          "time": 301.88,
+          "src": "media/slides/ch07_035.webp",
+          "title": "В бинтах у пульта"
+        },
+        {
+          "time": 311.5,
+          "src": "media/slides/ch07_036.webp",
+          "title": "Операция через стену"
+        },
+        {
+          "time": 320.4,
+          "src": "media/slides/ch07_037.webp",
+          "title": "Остановленные инструменты"
+        },
+        {
+          "time": 328.12,
+          "src": "media/slides/ch07_038.webp",
+          "title": "Бессильное ожидание"
+        },
+        {
+          "time": 337.24,
+          "src": "media/slides/ch07_039.webp",
+          "title": "Там, где нечего чинить"
+        },
+        {
+          "time": 349.68,
+          "src": "media/slides/ch07_040.webp",
+          "title": "Дежурство у стекла"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c16_ch07_0",
+          "shortsCode": "Круг 16",
+          "time": 339.0,
+          "question": "Почему бессильное ожидание у постели раненого друга бьёт сильнее самого подвига?",
+          "anchor": "Почему инженер, который не ломается под угрозой гибели целой звезды,",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. Взрыв на Байконуре и возвращение памяти",
+      "shortTitle": "Взрыв на Байконуре и возвращение памяти",
+      "duration": 352.61,
+      "audio": "media/chapters/ch08.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "Тихий стук в темноте"
+        },
+        {
+          "time": 5.04,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Рокки очнулся"
+        },
+        {
+          "time": 9.24,
+          "src": "media/slides/ch08_003.webp",
+          "title": "Защитная корка"
+        },
+        {
+          "time": 19.0,
+          "src": "media/slides/ch08_004.webp",
+          "title": "Кофе и сарказм"
+        },
+        {
+          "time": 31.78,
+          "src": "media/slides/ch08_005.webp",
+          "title": "Улыбка неведения"
+        },
+        {
+          "time": 37.04,
+          "src": "media/slides/ch08_006.webp",
+          "title": "Прорыв под микроскопом"
+        },
+        {
+          "time": 46.5,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Имя хищника — таумеба"
+        },
+        {
+          "time": 50.1,
+          "src": "media/slides/ch08_008.webp",
+          "title": "Кромешная тьма"
+        },
+        {
+          "time": 54.46,
+          "src": "media/slides/ch08_009.webp",
+          "title": "Бурая жижа"
+        },
+        {
+          "time": 60.48,
+          "src": "media/slides/ch08_010.webp",
+          "title": "Опустошённые баки"
+        },
+        {
+          "time": 64.54,
+          "src": "media/slides/ch08_011.webp",
+          "title": "Четыре спасительных «битла»"
+        },
+        {
+          "time": 77.86,
+          "src": "media/slides/ch08_012.webp",
+          "title": "Курс обратно к «Блип-Эй»"
+        },
+        {
+          "time": 87.68,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Воспоминание: Байконур"
+        },
+        {
+          "time": 93.4,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Разговор экипажа"
+        },
+        {
+          "time": 102.0,
+          "src": "media/slides/ch08_015.webp",
+          "title": "Три спокойных выбора"
+        },
+        {
+          "time": 110.96,
+          "src": "media/slides/ch08_016.webp",
+          "title": "Вспышка над степью"
+        },
+        {
+          "time": 115.06,
+          "src": "media/slides/ch08_017.webp",
+          "title": "Ударная волна"
+        },
+        {
+          "time": 119.36,
+          "src": "media/slides/ch08_018.webp",
+          "title": "Испарившийся центр"
+        },
+        {
+          "time": 131.66,
+          "src": "media/slides/ch08_019.webp",
+          "title": "Шестнадцать погибших"
+        },
+        {
+          "time": 139.12,
+          "src": "media/slides/ch08_020.webp",
+          "title": "Приказ о запуске"
+        },
+        {
+          "time": 148.72,
+          "src": "media/slides/ch08_021.webp",
+          "title": "Третий кандидат"
+        },
+        {
+          "time": 160.42,
+          "src": "media/slides/ch08_022.webp",
+          "title": "«Я не хочу умирать»"
+        },
+        {
+          "time": 165.02,
+          "src": "media/slides/ch08_023.webp",
+          "title": "Четыре с половиной часа"
+        },
+        {
+          "time": 168.08,
+          "src": "media/slides/ch08_024.webp",
+          "title": "Отказ в трейлере"
+        },
+        {
+          "time": 174.62,
+          "src": "media/slides/ch08_025.webp",
+          "title": "Беспощадный приговор"
+        },
+        {
+          "time": 187.5,
+          "src": "media/slides/ch08_026.webp",
+          "title": "Крик о праве жить"
+        },
+        {
+          "time": 193.22,
+          "src": "media/slides/ch08_027.webp",
+          "title": "Арест в трейлере"
+        },
+        {
+          "time": 198.3,
+          "src": "media/slides/ch08_028.webp",
+          "title": "Стирание памяти"
+        },
+        {
+          "time": 208.48,
+          "src": "media/slides/ch08_029.webp",
+          "title": "Один против миллиардов"
+        },
+        {
+          "time": 217.56,
+          "src": "media/slides/ch08_030.webp",
+          "title": "Граница права на жизнь"
+        },
+        {
+          "time": 230.2,
+          "src": "media/slides/ch08_031.webp",
+          "title": "Провал первых опытов"
+        },
+        {
+          "time": 243.22,
+          "src": "media/slides/ch08_032.webp",
+          "title": "Оцепенение"
+        },
+        {
+          "time": 247.98,
+          "src": "media/slides/ch08_033.webp",
+          "title": "Раздвоение жизни"
+        },
+        {
+          "time": 263.62,
+          "src": "media/slides/ch08_034.webp",
+          "title": "Два отражения"
+        },
+        {
+          "time": 271.74,
+          "src": "media/slides/ch08_035.webp",
+          "title": "Чистый лист и звезда"
+        },
+        {
+          "time": 283.32,
+          "src": "media/slides/ch08_036.webp",
+          "title": "Наедине с правдой"
+        },
+        {
+          "time": 294.02,
+          "src": "media/slides/ch08_037.webp",
+          "title": "Честное признание"
+        },
+        {
+          "time": 310.74,
+          "src": "media/slides/ch08_038.webp",
+          "title": "Направленная селекция"
+        },
+        {
+          "time": 324.3,
+          "src": "media/slides/ch08_039.webp",
+          "title": "С открытыми глазами"
+        },
+        {
+          "time": 330.8,
+          "src": "media/slides/ch08_040.webp",
+          "title": "Освобождающая правда"
+        },
+        {
+          "time": 345.88,
+          "src": "media/slides/ch08_041.webp",
+          "title": "Точка опоры в космосе"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c09_ch08_0",
+          "shortsCode": "Круг 9",
+          "time": 207.1,
+          "question": "Имеет ли человечество право требовать от одного человека умереть за всех — и действительно ли отказ является трусостью?",
+          "anchor": "Имеет ли человечество право требовать от одного живого человека, чтобы",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c08_ch08_1",
+          "shortsCode": "Круг 8",
+          "time": 263.24,
+          "question": "Зачем автору понадобилась амнезия — и можно ли считать храбростью смелость человека, забывшего собственную биографию?",
+          "anchor": "Кто из этих двоих настоящий — тот, кто в панике",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c18_ch08_2",
+          "shortsCode": "Круг 18",
+          "time": 332.24,
+          "question": "Можно ли заставить труса стать героем — и почему честное «я трус» освобождает сильнее чужого прощения?",
+          "anchor": "Можно ли внешним принуждением заставить труса стать героем — и",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. Прощание, побег таумебы и разворот за другом",
+      "shortTitle": "Прощание, побег таумебы и разворот за другом",
+      "duration": 369.13,
+      "audio": "media/chapters/ch09.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "Снова состыкованы"
+        },
+        {
+          "time": 6.4,
+          "src": "media/slides/ch09_002.webp",
+          "title": "Устойчивый штамм"
+        },
+        {
+          "time": 20.06,
+          "src": "media/slides/ch09_003.webp",
+          "title": "Зачистка отсеков"
+        },
+        {
+          "time": 27.54,
+          "src": "media/slides/ch09_004.webp",
+          "title": "Отстрел отсека"
+        },
+        {
+          "time": 37.12,
+          "src": "media/slides/ch09_005.webp",
+          "title": "Три новых бака"
+        },
+        {
+          "time": 42.78,
+          "src": "media/slides/ch09_006.webp",
+          "title": "Полные баки"
+        },
+        {
+          "time": 49.0,
+          "src": "media/slides/ch09_007.webp",
+          "title": "Прощальный тост"
+        },
+        {
+          "time": 62.66,
+          "src": "media/slides/ch09_008.webp",
+          "title": "Последнее прощание"
+        },
+        {
+          "time": 73.58,
+          "src": "media/slides/ch09_009.webp",
+          "title": "Слёзы расставания"
+        },
+        {
+          "time": 76.12,
+          "src": "media/slides/ch09_010.webp",
+          "title": "«У тебя лицо протекает»"
+        },
+        {
+          "time": 84.46,
+          "src": "media/slides/ch09_011.webp",
+          "title": "Расхождение курсов"
+        },
+        {
+          "time": 88.74,
+          "src": "media/slides/ch09_012.webp",
+          "title": "Курс на Солнце"
+        },
+        {
+          "time": 95.48,
+          "src": "media/slides/ch09_013.webp",
+          "title": "Камера на Байконуре"
+        },
+        {
+          "time": 112.7,
+          "src": "media/slides/ch09_014.webp",
+          "title": "Огонёк в петроваскопе"
+        },
+        {
+          "time": 121.2,
+          "src": "media/slides/ch09_015.webp",
+          "title": "Тридцать второй день"
+        },
+        {
+          "time": 132.0,
+          "src": "media/slides/ch09_016.webp",
+          "title": "Новый побег таумебы"
+        },
+        {
+          "time": 134.0,
+          "src": "media/slides/ch09_017.webp",
+          "title": "Хладнокровный карантин"
+        },
+        {
+          "time": 143.5,
+          "src": "media/slides/ch09_018.webp",
+          "title": "Сброс заражённого бака"
+        },
+        {
+          "time": 153.32,
+          "src": "media/slides/ch09_019.webp",
+          "title": "Пробитый ксенонит"
+        },
+        {
+          "time": 169.96,
+          "src": "media/slides/ch09_020.webp",
+          "title": "Невозможная загадка"
+        },
+        {
+          "time": 176.24,
+          "src": "media/slides/ch09_021.webp",
+          "title": "Упавший завтрак"
+        },
+        {
+          "time": 183.14,
+          "src": "media/slides/ch09_022.webp",
+          "title": "Эволюция сквозь стены"
+        },
+        {
+          "time": 197.0,
+          "src": "media/slides/ch09_023.webp",
+          "title": "Ловушка для «Блип-Эй»"
+        },
+        {
+          "time": 206.36,
+          "src": "media/slides/ch09_024.webp",
+          "title": "Бросок к петроваскопу"
+        },
+        {
+          "time": 208.56,
+          "src": "media/slides/ch09_025.webp",
+          "title": "Погасший корабль"
+        },
+        {
+          "time": 215.76,
+          "src": "media/slides/ch09_026.webp",
+          "title": "Первый путь — домой"
+        },
+        {
+          "time": 228.54,
+          "src": "media/slides/ch09_027.webp",
+          "title": "Второй путь — назад в тьму"
+        },
+        {
+          "time": 244.04,
+          "src": "media/slides/ch09_028.webp",
+          "title": "Образ друга перед глазами"
+        },
+        {
+          "time": 252.38,
+          "src": "media/slides/ch09_029.webp",
+          "title": "Запуск четырёх «битлов»"
+        },
+        {
+          "time": 256.0,
+          "src": "media/slides/ch09_030.webp",
+          "title": "Разворот «Аве Марии»"
+        },
+        {
+          "time": 258.72,
+          "src": "media/slides/ch09_031.webp",
+          "title": "Девятисоттераваттный фонарь"
+        },
+        {
+          "time": 270.16,
+          "src": "media/slides/ch09_032.webp",
+          "title": "«Да, я точно умру!»"
+        },
+        {
+          "time": 283.24,
+          "src": "media/slides/ch09_033.webp",
+          "title": "Прыжок в темноту"
+        },
+        {
+          "time": 290.5,
+          "src": "media/slides/ch09_034.webp",
+          "title": "Удар ключом по обшивке"
+        },
+        {
+          "time": 297.86,
+          "src": "media/slides/ch09_035.webp",
+          "title": "«Грейс, вопрос?»"
+        },
+        {
+          "time": 305.42,
+          "src": "media/slides/ch09_036.webp",
+          "title": "Снова вместе"
+        },
+        {
+          "time": 307.48,
+          "src": "media/slides/ch09_037.webp",
+          "title": "Ужас Рокки"
+        },
+        {
+          "time": 317.9,
+          "src": "media/slides/ch09_038.webp",
+          "title": "Двадцать два миллиона килограммов надежды"
+        },
+        {
+          "time": 334.12,
+          "src": "media/slides/ch09_039.webp",
+          "title": "Фирменный кулачок"
+        },
+        {
+          "time": 344.18,
+          "src": "media/slides/ch09_040.webp",
+          "title": "Разворот ради одного"
+        },
+        {
+          "time": 355.02,
+          "src": "media/slides/ch09_041.webp",
+          "title": "Торжество свободного выбора"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c19_ch09_0",
+          "shortsCode": "Круг 19",
+          "time": 342.18,
+          "question": "Почему Грейс не смог пожертвовать собой ради семи миллиардов землян, но добровольно повернул корабль ради одного инопланетянина?",
+          "anchor": "Почему человек, который не смог заставить себя пожертвовать жизнью ради",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. Шестнадцать лет спустя: урок на Эриде",
+      "shortTitle": "Шестнадцать лет спустя: урок на Эриде",
+      "duration": 364.38,
+      "audio": "media/chapters/ch10.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Шестнадцать лет спустя на чужой планете"
+        },
+        {
+          "time": 2.12,
+          "src": "media/slides/ch10_002.webp",
+          "title": "Утро под янтарным светом: мебургер и часы"
+        },
+        {
+          "time": 23.14,
+          "src": "media/slides/ch10_003.webp",
+          "title": "Тяжесть первых лет"
+        },
+        {
+          "time": 27.94,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Скудный рацион первых лет"
+        },
+        {
+          "time": 32.82,
+          "src": "media/slides/ch10_005.webp",
+          "title": "Шестнадцать световых лет тишины"
+        },
+        {
+          "time": 46.12,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Тридцать дежурных за стеной купола"
+        },
+        {
+          "time": 56.02,
+          "src": "media/slides/ch10_007.webp",
+          "title": "Великий научный гул ради одного человека"
+        },
+        {
+          "time": 67.42,
+          "src": "media/slides/ch10_008.webp",
+          "title": "Синтез витаминов и клонирование"
+        },
+        {
+          "time": 76.38,
+          "src": "media/slides/ch10_009.webp",
+          "title": "Тяжесть двойной гравитации"
+        },
+        {
+          "time": 92.12,
+          "src": "media/slides/ch10_010.webp",
+          "title": "Семьдесят один земной год"
+        },
+        {
+          "time": 102.3,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Каменный двор под куполом"
+        },
+        {
+          "time": 111.18,
+          "src": "media/slides/ch10_012.webp",
+          "title": "Искусственное солнце из лампочек"
+        },
+        {
+          "time": 124.78,
+          "src": "media/slides/ch10_013.webp",
+          "title": "Дорога к переговорной"
+        },
+        {
+          "time": 133.78,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Понимание без словарей"
+        },
+        {
+          "time": 139.72,
+          "src": "media/slides/ch10_015.webp",
+          "title": "Восторг Рокки"
+        },
+        {
+          "time": 150.18,
+          "src": "media/slides/ch10_016.webp",
+          "title": "Возрождённое Солнце"
+        },
+        {
+          "time": 153.5,
+          "src": "media/slides/ch10_017.webp",
+          "title": "Замершее дыхание победы"
+        },
+        {
+          "time": 158.36,
+          "src": "media/slides/ch10_018.webp",
+          "title": "Возвращение зондов к Земле"
+        },
+        {
+          "time": 168.32,
+          "src": "media/slides/ch10_019.webp",
+          "title": "Слёзы облегчения"
+        },
+        {
+          "time": 170.74,
+          "src": "media/slides/ch10_020.webp",
+          "title": "Снова протекает лицо"
+        },
+        {
+          "time": 179.02,
+          "src": "media/slides/ch10_021.webp",
+          "title": "Клешня у прозрачного стекла"
+        },
+        {
+          "time": 183.68,
+          "src": "media/slides/ch10_022.webp",
+          "title": "Монументально эпичный кулачок"
+        },
+        {
+          "time": 193.4,
+          "src": "media/slides/ch10_023.webp",
+          "title": "Смысл всей жизни"
+        },
+        {
+          "time": 203.96,
+          "src": "media/slides/ch10_024.webp",
+          "title": "Вопрос о возвращении домой"
+        },
+        {
+          "time": 208.78,
+          "src": "media/slides/ch10_025.webp",
+          "title": "Корабль на орбите"
+        },
+        {
+          "time": 216.1,
+          "src": "media/slides/ch10_026.webp",
+          "title": "Тихое колебание"
+        },
+        {
+          "time": 225.58,
+          "src": "media/slides/ch10_027.webp",
+          "title": "Честная надежда друга"
+        },
+        {
+          "time": 230.4,
+          "src": "media/slides/ch10_028.webp",
+          "title": "Пора домой, охранять сон"
+        },
+        {
+          "time": 239.14,
+          "src": "media/slides/ch10_029.webp",
+          "title": "Вселенная, полная соседей"
+        },
+        {
+          "time": 251.48,
+          "src": "media/slides/ch10_030.webp",
+          "title": "Мы нашли друг друга"
+        },
+        {
+          "time": 257.44,
+          "src": "media/slides/ch10_031.webp",
+          "title": "Вдоль стены купола в чернильной тьме"
+        },
+        {
+          "time": 269.24,
+          "src": "media/slides/ch10_032.webp",
+          "title": "Цивилизация выстояла"
+        },
+        {
+          "time": 274.62,
+          "src": "media/slides/ch10_033.webp",
+          "title": "Сейчас у него есть работа"
+        },
+        {
+          "time": 281.56,
+          "src": "media/slides/ch10_034.webp",
+          "title": "Любимый зал под куполом"
+        },
+        {
+          "time": 293.44,
+          "src": "media/slides/ch10_035.webp",
+          "title": "Орган-клавиатура учителя"
+        },
+        {
+          "time": 304.62,
+          "src": "media/slides/ch10_036.webp",
+          "title": "Кто назовёт скорость света?"
+        },
+        {
+          "time": 315.12,
+          "src": "media/slides/ch10_037.webp",
+          "title": "Высшая верность или капитуляция?"
+        },
+        {
+          "time": 325.98,
+          "src": "media/slides/ch10_038.webp",
+          "title": "Возвращение к меловой доске"
+        },
+        {
+          "time": 337.74,
+          "src": "media/slides/ch10_039.webp",
+          "title": "Цена шестнадцати лет ожидания"
+        },
+        {
+          "time": 346.26,
+          "src": "media/slides/ch10_040.webp",
+          "title": "Там, где ты по-настоящему нужен"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c20_ch10_0",
+          "shortsCode": "Круг 20",
+          "time": 317.84,
+          "question": "Зачем Грейс остаётся на Эриде учителем — и какую цену он платит за этот выбор?",
+          "anchor": "Выбор остаться на чужой тёмной планете — это высшая верность",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. После книги (часть первая): о чём молчит Вейер и как работает взлом защит",
+      "shortTitle": "После книги (часть первая): о чём молчит Вейер и как работает взлом защит",
+      "duration": 329.66,
+      "audio": "media/chapters/ch11.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Последняя закрытая страница"
+        },
+        {
+          "time": 5.6,
+          "src": "media/slides/ch11_002.webp",
+          "title": "Слёзы над научной фантастикой"
+        },
+        {
+          "time": 12.88,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Книга-убежище и голос в наушниках"
+        },
+        {
+          "time": 25.04,
+          "src": "media/slides/ch11_004.webp",
+          "title": "Формулы, пробивающие броню"
+        },
+        {
+          "time": 32.32,
+          "src": "media/slides/ch11_005.webp",
+          "title": "То, о чём роман молчит"
+        },
+        {
+          "time": 38.58,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Имя корабля и смысл благодати"
+        },
+        {
+          "time": 45.3,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Космос без метафизики"
+        },
+        {
+          "time": 51.62,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Любопытство и верность другу"
+        },
+        {
+          "time": 59.76,
+          "src": "media/slides/ch11_009.webp",
+          "title": "Большое сюжетное умолчание"
+        },
+        {
+          "time": 63.78,
+          "src": "media/slides/ch11_010.webp",
+          "title": "Замерзающая Земля за кадром"
+        },
+        {
+          "time": 74.08,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Шестнадцать лет за скобками"
+        },
+        {
+          "time": 77.76,
+          "src": "media/slides/ch11_012.webp",
+          "title": "Упрёк в стерильности"
+        },
+        {
+          "time": 88.12,
+          "src": "media/slides/ch11_013.webp",
+          "title": "Пять научных пробоин"
+        },
+        {
+          "time": 108.24,
+          "src": "media/slides/ch11_014.webp",
+          "title": "Прощённые допущения"
+        },
+        {
+          "time": 111.32,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Хрупкое равновесие притчи"
+        },
+        {
+          "time": 120.64,
+          "src": "media/slides/ch11_016.webp",
+          "title": "Благодать светского инженера"
+        },
+        {
+          "time": 127.24,
+          "src": "media/slides/ch11_017.webp",
+          "title": "Тёмная сторона планеты"
+        },
+        {
+          "time": 137.44,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Призма науки и чувства"
+        },
+        {
+          "time": 144.88,
+          "src": "media/slides/ch11_019.webp",
+          "title": "Два огня в темноте"
+        },
+        {
+          "time": 155.62,
+          "src": "media/slides/ch11_020.webp",
+          "title": "Пауза размышления — круг двадцать один"
+        },
+        {
+          "time": 161.38,
+          "src": "media/slides/ch11_021.webp",
+          "title": "Взлом защитного цинизма"
+        },
+        {
+          "time": 168.14,
+          "src": "media/slides/ch11_022.webp",
+          "title": "Разбирайся вместе с героем"
+        },
+        {
+          "time": 181.78,
+          "src": "media/slides/ch11_023.webp",
+          "title": "Маска задачника и скрытая глубина"
+        },
+        {
+          "time": 192.68,
+          "src": "media/slides/ch11_024.webp",
+          "title": "Уют посреди бездны"
+        },
+        {
+          "time": 197.78,
+          "src": "media/slides/ch11_025.webp",
+          "title": "Одиночество и тень разлуки"
+        },
+        {
+          "time": 212.11,
+          "src": "media/slides/ch11_026.webp",
+          "title": "Смех поверх уязвимости"
+        },
+        {
+          "time": 217.32,
+          "src": "media/slides/ch11_027.webp",
+          "title": "Ловушка первого лица и амнезии"
+        },
+        {
+          "time": 227.6,
+          "src": "media/slides/ch11_028.webp",
+          "title": "Полюбить до горькой правды"
+        },
+        {
+          "time": 236.72,
+          "src": "media/slides/ch11_029.webp",
+          "title": "Судить страх как свой собственный"
+        },
+        {
+          "time": 247.76,
+          "src": "media/slides/ch11_030.webp",
+          "title": "Эффект живого примера"
+        },
+        {
+          "time": 252.18,
+          "src": "media/slides/ch11_031.webp",
+          "title": "Сила сомневающегося героя"
+        },
+        {
+          "time": 262.34,
+          "src": "media/slides/ch11_032.webp",
+          "title": "Слабость поверх мастерства"
+        },
+        {
+          "time": 272.68,
+          "src": "media/slides/ch11_033.webp",
+          "title": "Блестящий учёный с человеческим страхом"
+        },
+        {
+          "time": 281.06,
+          "src": "media/slides/ch11_034.webp",
+          "title": "Тренажёр смелости на два часа"
+        },
+        {
+          "time": 293.26,
+          "src": "media/slides/ch11_035.webp",
+          "title": "Зеркало чужой трусости"
+        },
+        {
+          "time": 304.52,
+          "src": "media/slides/ch11_036.webp",
+          "title": "Скрытое условие симпатии"
+        },
+        {
+          "time": 312.4,
+          "src": "media/slides/ch11_037.webp",
+          "title": "Дверь к первому шагу"
+        },
+        {
+          "time": 325.0,
+          "src": "media/slides/ch11_038.webp",
+          "title": "Пауза размышления — круг двадцать два"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c21_ch11_0",
+          "shortsCode": "Круг 21",
+          "time": 122.4,
+          "question": "О чём молчит светский инженер — и почему 16 лет на Земле вынесены за скобки?",
+          "anchor": "Что на самом деле стоит на месте благодати и смысла",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c22_ch11_1",
+          "shortsCode": "Круг 22",
+          "time": 294.26,
+          "question": "Почему рассказ от первого лица с «запоздалым позором» заставляет полюбить труса и выйти из книги с чувством «я смог»?",
+          "anchor": "Как сама форма романа — рассказ от первого лица в",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Раздел 12. После книги (часть вторая): контрольный опыт фильма и практика для жизни",
+      "shortTitle": "После книги (часть вторая): контрольный опыт фильма и практика для жизни",
+      "duration": 326.41,
+      "audio": "media/chapters/ch12.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch12_001.webp",
+          "title": "Контрольный опыт весны 2026 года"
+        },
+        {
+          "time": 6.38,
+          "src": "media/slides/ch12_002.webp",
+          "title": "Огни кинозала"
+        },
+        {
+          "time": 20.24,
+          "src": "media/slides/ch12_003.webp",
+          "title": "Сокращённый научный костяк"
+        },
+        {
+          "time": 35.16,
+          "src": "media/slides/ch12_004.webp",
+          "title": "Утраченная цена разворота"
+        },
+        {
+          "time": 43.96,
+          "src": "media/slides/ch12_005.webp",
+          "title": "Язык жестов и звука"
+        },
+        {
+          "time": 50.38,
+          "src": "media/slides/ch12_006.webp",
+          "title": "Телесные образы экрана"
+        },
+        {
+          "time": 66.64,
+          "src": "media/slides/ch12_007.webp",
+          "title": "Ева Стратт на ледоколе"
+        },
+        {
+          "time": 74.34,
+          "src": "media/slides/ch12_008.webp",
+          "title": "Светлый биокупол кинофинала"
+        },
+        {
+          "time": 82.82,
+          "src": "media/slides/ch12_009.webp",
+          "title": "Слёзы в тёмном зале"
+        },
+        {
+          "time": 86.48,
+          "src": "media/slides/ch12_010.webp",
+          "title": "Два вывода контрольного опыта"
+        },
+        {
+          "time": 90.22,
+          "src": "media/slides/ch12_011.webp",
+          "title": "Связь двух одиноких существ"
+        },
+        {
+          "time": 96.98,
+          "src": "media/slides/ch12_012.webp",
+          "title": "Смысловая цена упрощения"
+        },
+        {
+          "time": 103.94,
+          "src": "media/slides/ch12_013.webp",
+          "title": "Разворот без цены жизни"
+        },
+        {
+          "time": 111.06,
+          "src": "media/slides/ch12_014.webp",
+          "title": "Межзвёздный отпуск вместо расплаты"
+        },
+        {
+          "time": 119.34,
+          "src": "media/slides/ch12_015.webp",
+          "title": "Когда видна цена дружбы"
+        },
+        {
+          "time": 127.26,
+          "src": "media/slides/ch12_016.webp",
+          "title": "Сердце истории"
+        },
+        {
+          "time": 140.9,
+          "src": "media/slides/ch12_017.webp",
+          "title": "Весы кино и книги"
+        },
+        {
+          "time": 152.32,
+          "src": "media/slides/ch12_018.webp",
+          "title": "Книжный или киношный финал?"
+        },
+        {
+          "time": 157.12,
+          "src": "media/slides/ch12_019.webp",
+          "title": "Пауза размышления — круг двадцать три"
+        },
+        {
+          "time": 162.86,
+          "src": "media/slides/ch12_020.webp",
+          "title": "От книги к собственной жизни"
+        },
+        {
+          "time": 167.16,
+          "src": "media/slides/ch12_021.webp",
+          "title": "Стать источником света"
+        },
+        {
+          "time": 181.34,
+          "src": "media/slides/ch12_022.webp",
+          "title": "Вертикаль и горизонталь"
+        },
+        {
+          "time": 195.24,
+          "src": "media/slides/ch12_023.webp",
+          "title": "Шаг первый: собственный вопрос"
+        },
+        {
+          "time": 200.24,
+          "src": "media/slides/ch12_024.webp",
+          "title": "Час тишины без экрана"
+        },
+        {
+          "time": 209.3,
+          "src": "media/slides/ch12_025.webp",
+          "title": "Шаг второй: проверка фактом"
+        },
+        {
+          "time": 212.32,
+          "src": "media/slides/ch12_026.webp",
+          "title": "Важнее собственного самолюбия"
+        },
+        {
+          "time": 227.02,
+          "src": "media/slides/ch12_027.webp",
+          "title": "Шаг третий: ревизия уютного кокона"
+        },
+        {
+          "time": 235.88,
+          "src": "media/slides/ch12_028.webp",
+          "title": "Один маленький настоящий шаг"
+        },
+        {
+          "time": 245.34,
+          "src": "media/slides/ch12_029.webp",
+          "title": "Шаг четвёртый: личный ритуал опоры"
+        },
+        {
+          "time": 248.58,
+          "src": "media/slides/ch12_030.webp",
+          "title": "Тихая ежедневная забота"
+        },
+        {
+          "time": 258.74,
+          "src": "media/slides/ch12_031.webp",
+          "title": "Горизонталь навстречу Иному"
+        },
+        {
+          "time": 262.88,
+          "src": "media/slides/ch12_032.webp",
+          "title": "Шаг пятый: чужая система счисления"
+        },
+        {
+          "time": 281.02,
+          "src": "media/slides/ch12_033.webp",
+          "title": "Шаг шестой: охрана чужого сна"
+        },
+        {
+          "time": 284.04,
+          "src": "media/slides/ch12_034.webp",
+          "title": "Просто остаться рядом"
+        },
+        {
+          "time": 295.34,
+          "src": "media/slides/ch12_035.webp",
+          "title": "Светлая поляна в тёмном лесу"
+        },
+        {
+          "time": 300.98,
+          "src": "media/slides/ch12_036.webp",
+          "title": "Светлая поляна в обычных буднях"
+        },
+        {
+          "time": 309.04,
+          "src": "media/slides/ch12_037.webp",
+          "title": "Ваш шаг на этой неделе"
+        },
+        {
+          "time": 320.04,
+          "src": "media/slides/ch12_038.webp",
+          "title": "Звёздное небо, полное соседей"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c23_ch12_0",
+          "shortsCode": "Круг 23",
+          "time": 124.74,
+          "question": "Почему фильм, вырезавший половину науки, угрозу голодной смерти и 16 лет старости, всё равно довёл залы до слёз — и что при этом исчезло?",
+          "anchor": "Что показал этот контрольный опыт экранизации: если вырезать половину твёрдой",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c24_ch12_1",
+          "shortsCode": "Круг 24",
+          "time": 303.02,
+          "question": "Как перенести опыт «безопасной поляны» и «состояния без панциря» в свою жизнь?",
+          "anchor": "Как перенести опыт безопасной поляны и жизни без защитного панциря",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    }
+  ]
+}
